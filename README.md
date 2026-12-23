@@ -1,4 +1,4 @@
-Live Wallpaper Monitor v3.0
+LIVE WALLPAPER MONITOR (WINDOWS VERSION)
 <img width="1344" height="756" alt="image_a40462f7" src="https://github.com/user-attachments/assets/37b89088-1f9f-4d4b-8e36-4c5db6d50daf" />
 A lightweight, standalone *live wallpaper* and system telemetry monitor (*CPU & RAM*) built and optimized specifically for Windows 10 and Windows 11.
 
