@@ -6,8 +6,7 @@ Aplikasi *live wallpaper* dan pemantau telemetri sistem (*CPU & RAM*) yang ringa
 
 Dirancang agar tetap mulus pada perangkat dengan spesifikasi terbatas dengan menghentikan beban UI saat berjalan di *System Tray* serta menjeda pemutaran secara otomatis saat Anda bermain game atau membuka aplikasi layar penuh (*fullscreen*).
 
-![Preview Aplikasi](link-screenshot-anda.png)
-*(Tip: Unggah screenshot aplikasi Anda ke GitHub Issues/Assets lalu tempelkan link-nya di sini)*
+(aplikasi ini di kerjakan oleh ai, jika ada masalah/bug melaporkan kepada kami tim pengembang)
 
 ---
 
