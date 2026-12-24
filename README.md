@@ -1,15 +1,15 @@
 <div align="center">
 
-<img width="100%" alt="AuraDesk-FX Banner" src="https://github.com/user-attachments/assets/eb655d01-e5f0-4f6b-a57b-f7476e76bcaf" />
+<img width="1344" height="756" alt="image_5fc59cdb" src="https://github.com/user-attachments/assets/eb655d01-e5f0-4f6b-a57b-f7476e76bcaf" />
 
 # ✨ AuraDesk-FX
 
 **Hardware-Accelerated Live Wallpaper, Telemetry & Transparent Taskbar Engine for Windows**
 
-[![Platform](https://shields.io)](#)
-[![Release](https://shields.io)](#)
-[![Architecture](https://shields.io)](#)
-[![License](https://shields.io)](#)
+![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011%20(24H2%2B)-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Release](https://img.shields.io/badge/Version-v3.1.0-10B981?style=for-the-badge)
+![Architecture](https://img.shields.io/badge/Architecture-x64%20Standalone-6366F1?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge)
 
 [Key Features](#-key-features) • [Screenshots](#-screenshots) • [Taskbar Modes](#-transparent-taskbar-compatibility) • [Installation](#-installation) • [Feedback](#-bug-reports--feedback)
 
@@ -31,14 +31,14 @@ Designed to run smoothly even on low-spec hardware, AuraDesk-FX completely halts
 ## 📸 Screenshots
 
 <div align="center">
-  <img width="100%" alt="AuraDesk-FX Dashboard UI" src="https://github.com/user-attachments/assets/1299eec4-41ff-44bd-8497-af8bc6a47731" />
+  <img width="1344" height="756" alt="image_963a8baf" src="https://github.com/user-attachments/assets/1299eec4-41ff-44bd-8497-af8bc6a47731" />
   <p><i>OLED Dark UI Control Panel with Live CPU/RAM Telemetry & Quick History</i></p>
 </div>
 
 <br/>
 
 <div align="center">
-  <img width="100%" alt="AuraDesk-FX Desktop & Transparent Taskbar" src="https://github.com/user-attachments/assets/af237ef4-93df-48fa-85ce-058d1bbac70a" />
+  <img width="1365" height="766" alt="Screenshot 2026-12-24 115205" src="https://github.com/user-attachments/assets/af237ef4-93df-48fa-85ce-058d1bbac70a" />
   <p><i>Live Wallpaper running seamlessly behind desktop icons with Transparent Taskbar enabled</i></p>
 </div>
 
@@ -56,7 +56,7 @@ Designed to run smoothly even on low-spec hardware, AuraDesk-FX completely halts
 * **Real-Time Telemetry:** Features an **OLED Dark UI** monitoring panel displaying live CPU load, RAM usage (including `QtWebEngine` child processes), active threads, screen resolution, and monitor refresh rate.
 * **Quick History & Startup Management:** Saves up to **12 recent media items** with locally cached thumbnails, logarithmic volume/mute controls, and an optional **Run at Windows startup** toggle.
 
-### 🧪 Experimental Transparent Taskbar
+### 🧪 Transparent Taskbar Compatibility
 Event-driven taskbar transparency using lightweight **WinEvent Hooks** with **zero polling overhead**.
 
 | Operating System | Supported Effects | Implementation |
@@ -87,5 +87,5 @@ Found a bug, visual glitch on a specific Windows build, or have a feature reques
 ---
 
 <div align="center">
-  <sub>Built with ❤️ by the <b>AuraDesk-FX Development Team</b></sub>
+  <sub>Built with  by the <b>AuraDesk-FX Development Team</b></sub>
 </div>
